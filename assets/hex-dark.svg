@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="286" viewBox="0 0 880 286" font-family='"Cascadia Mono","Cascadia Code",Consolas,"SF Mono",SFMono-Regular,Menlo,"DejaVu Sans Mono",monospace'>
+<style>@keyframes sweep { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes moveh { from { transform: translateX(0); } to { transform: translateX(432px); } }
+@keyframes movea { from { transform: translateX(0); } to { transform: translateX(147.2px); } }
+@keyframes on { from, to { opacity: 1; } }
+.clip { transform-box: fill-box; transform-origin: 0 50%; }
+.cur { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect x="0.5" y="30.5" width="879" height="255" rx="6" fill="#111a25" stroke="#24324a"/>
+<path d="M16.5 31 V12 a6 6 0 0 1 6 -6 H99.7 a6 6 0 0 1 6 6 V31" fill="#111a25" stroke="#24324a"/>
+<rect x="17" y="29" width="88.2" height="3" fill="#111a25"/>
+<text x="28" y="23" fill="#d7dfeb" font-size="13">Hex view</text>
+<defs><clipPath id="h0"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 0.50s both" x="144" y="75" width="432" height="23"/></clipPath><clipPath id="a0"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 0.50s both" x="614.5" y="75" width="147.2" height="23"/></clipPath><clipPath id="h1"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 1.10s both" x="144" y="99" width="432" height="23"/></clipPath><clipPath id="a1"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 1.10s both" x="614.5" y="99" width="147.2" height="23"/></clipPath><clipPath id="h2"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 1.70s both" x="144" y="123" width="432" height="23"/></clipPath><clipPath id="a2"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 1.70s both" x="614.5" y="123" width="147.2" height="23"/></clipPath><clipPath id="h3"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 2.30s both" x="144" y="147" width="432" height="23"/></clipPath><clipPath id="a3"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 2.30s both" x="614.5" y="147" width="147.2" height="23"/></clipPath><clipPath id="h4"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 2.90s both" x="144" y="171" width="432" height="23"/></clipPath><clipPath id="a4"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 2.90s both" x="614.5" y="171" width="147.2" height="23"/></clipPath><clipPath id="h5"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 3.50s both" x="144" y="195" width="432" height="23"/></clipPath><clipPath id="a5"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 3.50s both" x="614.5" y="195" width="147.2" height="23"/></clipPath><clipPath id="h6"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 4.10s both" x="144" y="219" width="432" height="23"/></clipPath><clipPath id="a6"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 4.10s both" x="614.5" y="219" width="147.2" height="23"/></clipPath><clipPath id="h7"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 4.70s both" x="144" y="243" width="432" height="23"/></clipPath><clipPath id="a7"><rect class="clip" style="animation: sweep 0.55s steps(16, end) 4.70s both" x="614.5" y="243" width="147.2" height="23"/></clipPath></defs>
+<text x="24 31.4 38.8 46.2 53.6 61 68.4" y="66" fill="#62728b" font-size="12" >Address</text>
+<text x="154.5" y="66" fill="#62728b" font-size="12" >0</text>
+<text x="181.5" y="66" fill="#62728b" font-size="12" >1</text>
+<text x="208.5" y="66" fill="#62728b" font-size="12" >2</text>
+<text x="235.5" y="66" fill="#62728b" font-size="12" >3</text>
+<text x="262.5" y="66" fill="#62728b" font-size="12" >4</text>
+<text x="289.5" y="66" fill="#62728b" font-size="12" >5</text>
+<text x="316.5" y="66" fill="#62728b" font-size="12" >6</text>
+<text x="343.5" y="66" fill="#62728b" font-size="12" >7</text>
+<text x="370.5" y="66" fill="#62728b" font-size="12" >8</text>
+<text x="397.5" y="66" fill="#62728b" font-size="12" >9</text>
+<text x="424.5" y="66" fill="#62728b" font-size="12" >A</text>
+<text x="451.5" y="66" fill="#62728b" font-size="12" >B</text>
+<text x="478.5" y="66" fill="#62728b" font-size="12" >C</text>
+<text x="505.5" y="66" fill="#62728b" font-size="12" >D</text>
+<text x="532.5" y="66" fill="#62728b" font-size="12" >E</text>
+<text x="559.5" y="66" fill="#62728b" font-size="12" >F</text>
+<line x1="359.5" y1="52" x2="359.5" y2="268" stroke="#24324a"/>
+<text x="24 33 42 51 60 69 78 87 96 105 114 123" y="92" fill="#62728b" font-size="15" >7FF6C0DE0000</text>
+<rect class="cur" style="animation: moveh 0.55s steps(16, end) 0.50s both, on 0.55s linear 0.50s" x="145" y="76" width="25" height="21" rx="2" fill="#f2c94c"/>
+<rect class="cur" style="animation: movea 0.55s steps(16, end) 0.50s both, on 0.55s linear 0.50s" x="614.5" y="76" width="9.2" height="21" rx="2" fill="#f2c94c"/>
+<text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="92" fill="#34435a" font-size="15">????????????????????????????????</text>
+<text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="92" fill="#34435a" font-size="15" >................</text>
+<g clip-path="url(#h0)"><rect x="144" y="75" width="432" height="23" fill="#111a25"/><text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="92" fill="#86aee3" font-size="15">6865792C2049276D20766F69642E206C</text></g>
+<g clip-path="url(#a0)"><rect x="614.5" y="75" width="147.2" height="23" fill="#111a25"/><text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="92" fill="#7fc9a3" font-size="15" >hey, I'm void. l</text></g>
+<text x="24 33 42 51 60 69 78 87 96 105 114 123" y="116" fill="#62728b" font-size="15" >7FF6C0DE0010</text>
+<rect class="cur" style="animation: moveh 0.55s steps(16, end) 1.10s both, on 0.55s linear 1.10s" x="145" y="100" width="25" height="21" rx="2" fill="#f2c94c"/>
+<rect class="cur" style="animation: movea 0.55s steps(16, end) 1.10s both, on 0.55s linear 1.10s" x="614.5" y="100" width="9.2" height="21" rx="2" fill="#f2c94c"/>
+<text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="116" fill="#34435a" font-size="15">????????????????????????????????</text>
+<text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="116" fill="#34435a" font-size="15" >................</text>
+<g clip-path="url(#h1)"><rect x="144" y="99" width="432" height="23" fill="#111a25"/><text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="116" fill="#86aee3" font-size="15">6F772D6C6576656C20646576656C6F70</text></g>
+<g clip-path="url(#a1)"><rect x="614.5" y="99" width="147.2" height="23" fill="#111a25"/><text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="116" fill="#7fc9a3" font-size="15" >ow-level develop</text></g>
+<text x="24 33 42 51 60 69 78 87 96 105 114 123" y="140" fill="#62728b" font-size="15" >7FF6C0DE0020</text>
+<rect class="cur" style="animation: moveh 0.55s steps(16, end) 1.70s both, on 0.55s linear 1.70s" x="145" y="124" width="25" height="21" rx="2" fill="#f2c94c"/>
+<rect class="cur" style="animation: movea 0.55s steps(16, end) 1.70s both, on 0.55s linear 1.70s" x="614.5" y="124" width="9.2" height="21" rx="2" fill="#f2c94c"/>
+<text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="140" fill="#34435a" font-size="15">????????????????????????????????</text>
+<text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="140" fill="#34435a" font-size="15" >................</text>
+<g clip-path="url(#h2)"><rect x="144" y="123" width="432" height="23" fill="#111a25"/><text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="140" fill="#86aee3" font-size="15">65722E20492074616B6520636F6E736F</text></g>
+<g clip-path="url(#a2)"><rect x="614.5" y="123" width="147.2" height="23" fill="#111a25"/><text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="140" fill="#7fc9a3" font-size="15" >er. I take conso</text></g>
+<text x="24 33 42 51 60 69 78 87 96 105 114 123" y="164" fill="#62728b" font-size="15" >7FF6C0DE0030</text>
+<rect class="cur" style="animation: moveh 0.55s steps(16, end) 2.30s both, on 0.55s linear 2.30s" x="145" y="148" width="25" height="21" rx="2" fill="#f2c94c"/>
+<rect class="cur" style="animation: movea 0.55s steps(16, end) 2.30s both, on 0.55s linear 2.30s" x="614.5" y="148" width="9.2" height="21" rx="2" fill="#f2c94c"/>
+<text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="164" fill="#34435a" font-size="15">????????????????????????????????</text>
+<text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="164" fill="#34435a" font-size="15" >................</text>
+<g clip-path="url(#h3)"><rect x="144" y="147" width="432" height="23" fill="#111a25"/><text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="164" fill="#86aee3" font-size="15">6C657320617061727420696E20736F66</text></g>
+<g clip-path="url(#a3)"><rect x="614.5" y="147" width="147.2" height="23" fill="#111a25"/><text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="164" fill="#7fc9a3" font-size="15" >les apart in sof</text></g>
+<text x="24 33 42 51 60 69 78 87 96 105 114 123" y="188" fill="#62728b" font-size="15" >7FF6C0DE0040</text>
+<rect class="cur" style="animation: moveh 0.55s steps(16, end) 2.90s both, on 0.55s linear 2.90s" x="145" y="172" width="25" height="21" rx="2" fill="#f2c94c"/>
+<rect class="cur" style="animation: movea 0.55s steps(16, end) 2.90s both, on 0.55s linear 2.90s" x="614.5" y="172" width="9.2" height="21" rx="2" fill="#f2c94c"/>
+<text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="188" fill="#34435a" font-size="15">????????????????????????????????</text>
+<text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="188" fill="#34435a" font-size="15" >................</text>
+<g clip-path="url(#h4)"><rect x="144" y="171" width="432" height="23" fill="#111a25"/><text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="188" fill="#86aee3" font-size="15">74776172653A2073797374656D206C69</text></g>
+<g clip-path="url(#a4)"><rect x="614.5" y="171" width="147.2" height="23" fill="#111a25"/><text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="188" fill="#7fc9a3" font-size="15" >tware: system li</text></g>
+<text x="24 33 42 51 60 69 78 87 96 105 114 123" y="212" fill="#62728b" font-size="15" >7FF6C0DE0050</text>
+<rect class="cur" style="animation: moveh 0.55s steps(16, end) 3.50s both, on 0.55s linear 3.50s" x="145" y="196" width="25" height="21" rx="2" fill="#f2c94c"/>
+<rect class="cur" style="animation: movea 0.55s steps(16, end) 3.50s both, on 0.55s linear 3.50s" x="614.5" y="196" width="9.2" height="21" rx="2" fill="#f2c94c"/>
+<text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="212" fill="#34435a" font-size="15">????????????????????????????????</text>
+<text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="212" fill="#34435a" font-size="15" >................</text>
+<g clip-path="url(#h5)"><rect x="144" y="195" width="432" height="23" fill="#111a25"/><text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="212" fill="#86aee3" font-size="15">627261726965732C2047505520636F64</text></g>
+<g clip-path="url(#a5)"><rect x="614.5" y="195" width="147.2" height="23" fill="#111a25"/><text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="212" fill="#7fc9a3" font-size="15" >braries, GPU cod</text></g>
+<text x="24 33 42 51 60 69 78 87 96 105 114 123" y="236" fill="#62728b" font-size="15" >7FF6C0DE0060</text>
+<rect class="cur" style="animation: moveh 0.55s steps(16, end) 4.10s both, on 0.55s linear 4.10s" x="145" y="220" width="25" height="21" rx="2" fill="#f2c94c"/>
+<rect class="cur" style="animation: movea 0.55s steps(16, end) 4.10s both, on 0.55s linear 4.10s" x="614.5" y="220" width="9.2" height="21" rx="2" fill="#f2c94c"/>
+<text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="236" fill="#34435a" font-size="15">????????????????????????????????</text>
+<text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="236" fill="#34435a" font-size="15" >................</text>
+<g clip-path="url(#h6)"><rect x="144" y="219" width="432" height="23" fill="#111a25"/><text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="236" fill="#86aee3" font-size="15">652C2066696C6520666F726D6174732E</text></g>
+<g clip-path="url(#a6)"><rect x="614.5" y="219" width="147.2" height="23" fill="#111a25"/><text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="236" fill="#7fc9a3" font-size="15" >e, file formats.</text></g>
+<text x="24 33 42 51 60 69 78 87 96 105 114 123" y="260" fill="#62728b" font-size="15" >7FF6C0DE0070</text>
+<rect class="cur" style="animation: moveh 0.55s steps(16, end) 4.70s both, on 0.55s linear 4.70s" x="145" y="244" width="25" height="21" rx="2" fill="#f2c94c"/>
+<rect class="cur" style="animation: movea 0.55s steps(16, end) 4.70s both, on 0.55s linear 4.70s" x="614.5" y="244" width="9.2" height="21" rx="2" fill="#f2c94c"/>
+<text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="260" fill="#34435a" font-size="15">????????????????????????????????</text>
+<text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="260" fill="#34435a" font-size="15" >................</text>
+<g clip-path="url(#h7)"><rect x="144" y="243" width="432" height="23" fill="#111a25"/><text x="150 159 177 186 204 213 231 240 258 267 285 294 312 321 339 348 366 375 393 402 420 429 447 456 474 483 501 510 528 537 555 564" y="260" fill="#86aee3" font-size="15">00000000000000000000000000000000</text></g>
+<g clip-path="url(#a7)"><rect x="614.5" y="243" width="147.2" height="23" fill="#111a25"/><text x="616 625.2 634.4 643.6 652.8 662 671.2 680.4 689.6 698.8 708 717.2 726.4 735.6 744.8 754" y="260" fill="#7fc9a3" font-size="15" >................</text></g>
+</svg>
