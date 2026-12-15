@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- The GitHub profile's pictures. build.ps1 opens this page once per #panel (CSS :target shows only that
+         panel) and saves each at twice its size into ../img. The look is the 0x chip of the avatar. -->
+    <style>
+      :root {
+        --bg: #0b0c11;
+        --grid: rgba(255, 255, 255, 0.035);
+        --chip: #11141d;
+        --purple: #7c5cff;
+        --lilac: #b9aaff;
+        --ink: #e8ecf5;
+        --muted: #9ba2b8;
+        --line: #272b3c;
+        --green: #3ddc84;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { background: transparent; overflow: hidden; }
+      body { font-family: "Bahnschrift", "Segoe UI", sans-serif; color: var(--ink); }
+      code, .mono { font-family: "Cascadia Mono", "Cascadia Code", Consolas, monospace; }
+      ul { list-style: none; }
+
+      .panel {
+        display: none; position: relative; width: 100vw; height: 100vh; overflow: hidden;
+        border-radius: 16px;
+        background-color: var(--bg);
+        background-image:
+          linear-gradient(var(--grid) 1px, transparent 1px),
+          linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+        background-size: 28px 28px;
+      }
+      .panel:target { display: block; }
+
+      /* Hero: the avatar's chip, stretched to the page's width. */
+      .pins { position: absolute; display: flex; justify-content: space-between; }
+      .pins i { display: block; background: var(--purple); }
+      .pins.top, .pins.bottom { left: 104px; right: 104px; height: 34px; }
+      .pins.top { top: 20px; }
+      .pins.bottom { bottom: 20px; }
+      .pins.top i, .pins.bottom i { width: 12px; height: 34px; }
+      .pins.left, .pins.right { top: 96px; bottom: 96px; width: 34px; flex-direction: column; }
+      .pins.left { left: 24px; }
+      .pins.right { right: 24px; }
+      .pins.left i, .pins.right i { width: 34px; height: 12px; }
+
+      #hero .chip {
+        position: absolute; inset: 50px 52px;
+        background: var(--chip); border: 6px solid var(--purple); border-radius: 24px;
+        box-shadow: 0 0 46px rgba(124, 92, 255, 0.28);
+        display: flex; align-items: center; gap: 40px; padding: 0 44px 0 48px;
+      }
+      #hero .mark { flex: none; display: flex; flex-direction: column; align-items: stretch; }
+      #hero .mark span { font-feature-settings: "zero"; font-size: 104px; font-weight: 600; line-height: 0.9; letter-spacing: -0.02em; }
+      #hero .mark i { display: block; height: 10px; margin-top: 18px; background: var(--purple); }
+      #hero .words { border-left: 2px solid var(--line); padding-left: 38px; }
+      #hero h1 { font-size: 60px; font-weight: 600; line-height: 1; letter-spacing: 0.01em; }
+      #hero .tag { margin-top: 14px; font-size: 25px; line-height: 1.2; }
+      #hero .tag code {
+        font-size: 0.88em; color: var(--lilac); padding: 0 8px; border-radius: 6px;
+        background: rgba(124, 92, 255, 0.16); border: 1px solid rgba(124, 92, 255, 0.5);
+      }
+      #hero .intro { margin-top: 12px; max-width: 470px; font-size: 17px; line-height: 1.45; color: var(--muted); }
+
+      /* Vilocity: the one block lit in the project's own green-to-purple. */
+      #vilocity .card {
+        position: absolute; inset: 22px;
+        border: 2px solid transparent; border-radius: 14px;
+        background:
+          linear-gradient(var(--chip), var(--chip)) padding-box,
+          linear-gradient(120deg, var(--green), var(--purple)) border-box;
+        display: grid; grid-template-columns: 1fr 316px; grid-template-rows: 1fr auto;
+        column-gap: 28px; row-gap: 18px; padding: 30px 30px 24px 32px;
+      }
+      #vilocity .legend {
+        position: absolute; top: -12px; left: 28px; padding: 0 10px;
+        background: var(--bg); font-size: 16px; line-height: 22px; color: var(--lilac);
+      }
+      #vilocity .head { display: flex; align-items: center; gap: 18px; }
+      #vilocity .head img { width: 84px; height: 84px; flex: none; }
+      #vilocity h2 { font-size: 50px; font-weight: 600; line-height: 1; }
+      #vilocity .what { margin-top: 16px; font-size: 19px; line-height: 1.4; max-width: 440px; }
+      #vilocity .status { margin-top: 10px; font-size: 16px; line-height: 1.4; color: var(--muted); display: flex; gap: 10px; align-items: baseline; }
+      #vilocity .status b { flex: none; width: 9px; height: 9px; border-radius: 50%; background: #f5b942; transform: translateY(-1px); }
+      #vilocity .proof {
+        background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+        padding: 20px 22px; display: flex; flex-direction: column; justify-content: center;
+      }
+      #vilocity .proof strong { font-size: 54px; font-weight: 700; line-height: 1; color: var(--green); }
+      #vilocity .proof span { margin-top: 10px; font-size: 16px; line-height: 1.35; }
+      #vilocity .proof small { margin-top: 10px; font-size: 13.5px; line-height: 1.35; color: var(--muted); }
+      #vilocity .tags { grid-column: 1 / -1; display: flex; gap: 10px; }
+      #vilocity .tags li {
+        font-size: 15px; line-height: 1; padding: 9px 13px; border-radius: 8px;
+        border: 1px solid var(--line); background: rgba(255, 255, 255, 0.025); color: var(--ink);
+      }
+
+      /* What I build: four blocks wired down to the bus that carries the stack. */
+      #build { padding: 26px 30px 0; }
+      #build h2 { font-size: 28px; font-weight: 600; line-height: 1; }
+      #build .blocks { margin-top: 20px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+      #build .block {
+        position: relative; padding: 18px 18px 20px;
+        background: var(--chip); border: 1px solid var(--line); border-radius: 12px;
+      }
+      #build .block::after {
+        content: ""; position: absolute; left: 50%; bottom: -27px; width: 2px; height: 26px;
+        background: var(--purple); opacity: 0.8;
+      }
+      #build .tile {
+        width: 42px; height: 42px; border-radius: 9px; display: grid; place-items: center;
+        background: rgba(124, 92, 255, 0.14); border: 1px solid rgba(124, 92, 255, 0.45); color: var(--lilac);
+      }
+      #build .tile svg { width: 24px; height: 24px; }
+      #build h3 { margin-top: 14px; font-size: 19px; font-weight: 600; line-height: 1.15; }
+      #build .block p { margin-top: 7px; font-size: 15px; line-height: 1.35; color: var(--muted); }
+      #build .bus {
+        margin-top: 26px; height: 64px; border-radius: 12px;
+        border: 2px solid var(--purple); background: rgba(124, 92, 255, 0.07);
+        display: flex; align-items: center; gap: 18px; padding: 0 18px;
+      }
+      #build .bus > span { font-size: 18px; font-weight: 600; color: var(--lilac); }
+      #build .bus ul { display: flex; align-items: center; gap: 8px; }
+      #build .bus li {
+        font-size: 15px; line-height: 1; padding: 8px 11px; border-radius: 7px;
+        background: var(--chip); border: 1px solid var(--line);
+      }
+      #build .bus li.gap { padding: 0; border: 0; background: none; width: 2px; height: 22px; background: var(--line); margin: 0 6px; }
+
+      /* Link buttons: one picture each, so each one can carry its own link. */
+      .btn {
+        border-radius: 10px; border: 2px solid var(--purple); background: var(--chip);
+        background-image: none;
+      }
+      .btn:target { display: flex; align-items: center; justify-content: center; gap: 9px; }
+      .btn svg { width: 19px; height: 19px; color: var(--lilac); flex: none; }
+      .btn span { font-size: 17px; line-height: 1; }
+    </style>
+  </head>
+  <body>
+    <section class="panel" id="hero">
+      <div class="pins top"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="pins bottom"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="pins left"><i></i><i></i><i></i><i></i></div>
+      <div class="pins right"><i></i><i></i><i></i><i></i></div>
+      <div class="chip">
+        <div class="mark"><span class="mono">0x</span><i></i></div>
+        <div class="words">
+          <h1>Voidopcode</h1>
+          <p class="tag">Turning <code>void</code> into shipped code.</p>
+          <p class="intro">I build tools that do the boring work for you, apps people actually use, and sometimes take things apart to see how they break.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="vilocity">
+      <div class="card">
+        <span class="legend">Main project</span>
+        <div>
+          <div class="head"><img src="vilocity-logo.svg" alt="" /><h2>Vilocity</h2></div>
+          <p class="what">Runs Xbox Series X|S games you own natively on Windows. Free and open source, written in Rust.</p>
+          <p class="status"><b></b>GTA VI gets into the open world. It isn't playable start to finish yet.</p>
+        </div>
+        <div class="proof">
+          <strong>59.9 fps</strong>
+          <span>GTA VI at native 1440p, ray tracing off, median of a two-minute city flight</span>
+          <small>Vilocity 1.0.6 on an RTX 5080, Ryzen 9 9950X3D, 64 GB, Windows 11</small>
+        </div>
+        <ul class="tags"><li>Ready-built zip</li><li>DLSS 5 on RTX 50</li><li>DLSS and AMD FSR frame generation</li><li>Linux through Proton</li></ul>
+      </div>
+    </section>
+
+    <section class="panel" id="build">
+      <h2>What I build</h2>
+      <div class="blocks">
+        <div class="block">
+          <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13v1M15 13v1M10 17h4"/><circle cx="12" cy="3" r="1"/></svg></div>
+          <h3>Automation &amp; bots</h3>
+          <p>Scripts and services that run on their own</p>
+        </div>
+        <div class="block">
+          <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 6.5h.01M9 6.5h.01M7 13h6M7 16h10"/></svg></div>
+          <h3>Web apps &amp; sites</h3>
+          <p>Frontends, dashboards and APIs</p>
+        </div>
+        <div class="block">
+          <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div>
+          <h3>Video &amp; media tools</h3>
+          <p>Clipping, rendering and content pipelines</p>
+        </div>
+        <div class="block">
+          <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M10 9l-2.5 2.5L10 14M14 9l2.5 2.5L14 14"/></svg></div>
+          <h3>Security &amp; reversing</h3>
+          <p>Low-level digging, reverse engineering, CTFs</p>
+        </div>
+      </div>
+      <div class="bus">
+        <span>Stack</span>
+        <ul><li>Python</li><li>JavaScript / TypeScript</li><li>C / C++</li><li>Rust</li><li class="gap"></li><li>Docker</li><li>Linux</li><li>Self-hosting</li></ul>
+      </div>
+    </section>
+
+    <section class="panel btn" id="btn-code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg><span>Vilocity code</span></section>
+    <section class="panel btn" id="btn-release"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg><span>Download 1.0.6</span></section>
+    <section class="panel btn" id="btn-discord"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Discord</span></section>
+    <section class="panel btn" id="btn-fluxer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></svg><span>Fluxer</span></section>
+    <section class="panel btn" id="btn-x"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4l14 16M19 4L5 20"/></svg><span>@voidopcode0x</span></section>
+  </body>
+</html>
