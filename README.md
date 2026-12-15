@@ -1,42 +1,23 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hex-dark.svg">
-    <img src="assets/hex-light.svg" width="100%" alt="Hex view of voidopcode.exe: 128 bytes of memory at 7FF6C0DE0000 that decode to: hey, I'm void. low-level developer. I take consoles apart in software: system libraries, GPU code, file formats.">
-  </picture>
+<p align="center">
+  <img src="img/hero.png" width="100%" alt="0x Voidopcode. Turning void into shipped code. I build tools that do the boring work for you, apps people actually use, and sometimes take things apart to see how they break.">
 </p>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/exec-dark.svg">
-    <img src="assets/exec-light.svg" width="100%" alt="Registers: seven s_mov_b64 exec instructions. Their 64-bit masks, drawn as the 64 lanes of a GPU wave, spell VOIDOPCODE.">
-  </picture>
+<p align="center">
+  <a href="https://git.gtahub.st/Voidopcode/Vilocity"><img src="img/vilocity.png" width="100%" alt="Main project: Vilocity. Runs Xbox Series X|S games you own natively on Windows. Free and open source, written in Rust. GTA VI gets into the open world; it isn't playable start to finish yet. 59.9 fps: GTA VI at native 1440p, ray tracing off, median of a two-minute city flight, Vilocity 1.0.6 on an RTX 5080, Ryzen 9 9950X3D, 64 GB, Windows 11. Ready-built zip, DLSS 5 on RTX 50, DLSS and AMD FSR frame generation, Linux through Proton."></a>
 </p>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/imports-dark.svg">
-    <img src="assets/imports-light.svg" width="100%" alt="Imports: std for Rust, d3d12 for Direct3D 12, dxil for HLSL and DXIL shaders, gfx10 for RDNA2 GPU code, ntdll for Windows internals, pe for reverse engineering.">
-  </picture>
+<p align="center">
+  <a href="https://git.gtahub.st/Voidopcode/Vilocity"><img src="img/btn-code.png" height="44" alt="Vilocity code"></a>
+  <a href="https://git.gtahub.st/Voidopcode/Vilocity/releases/latest"><img src="img/btn-release.png" height="44" alt="Download 1.0.6"></a>
+  <a href="https://discord.gg/mWzP7ejTek"><img src="img/btn-discord.png" height="44" alt="Discord"></a>
+  <a href="https://fluxer.gg/P7uJHT1U"><img src="img/btn-fluxer.png" height="44" alt="Fluxer"></a>
+  <a href="https://x.com/voidopcode0x"><img src="img/btn-x.png" height="44" alt="X: @voidopcode0x"></a>
 </p>
 
-<pre>
-Exports
+<p align="center">
+  <img src="img/build.png" width="100%" alt="What I build. Automation and bots: scripts and services that run on their own. Web apps and sites: frontends, dashboards and APIs. Video and media tools: clipping, rendering and content pipelines. Security and reversing: low-level digging, reverse engineering, CTFs. Stack: Python, JavaScript / TypeScript, C / C++, Rust, Docker, Linux, self-hosting.">
+</p>
 
-Address   Name
-C0DE2000  <a href="https://git.gtahub.st/Voidopcode/Vilocity">vilocity</a>   Xbox Series X|S games you own, run natively on Windows
-C0DE2008  <a href="https://git.gtahub.st/Voidopcode/Vilocity/releases/tag/v1.0.6">release</a>    1.0.6 (2026-12-14), ready-built: unzip it and play
-C0DE2010  <a href="https://discord.gg/mWzP7ejTek">discord</a>    the Vilocity server: help and news
-C0DE2018  <a href="https://fluxer.gg/P7uJHT1U">fluxer</a>     the same community, on Fluxer
-C0DE2020  <a href="https://x.com/voidopcode0x">x</a>          @voidopcode0x: every release
-</pre>
-
-<pre>
-Output
-
-vilocity  the code lives on git.gtahub.st now
-vilocity  GTA VI loads into the open world; not playable start to finish yet
-vilocity  1440p native, ray tracing off: 59.9 fps median on a two-minute city flight
-vilocity  ray tracing on, DLSS Quality: 49 fps, 98 shown with frame generation 2x
-vilocity  measured on an RTX 5080 · Ryzen 9 9950X3D · 64 GB · Windows 11
-vilocity  also new: DLSS 5 on RTX 50 cards, AMD FSR, Linux through Proton
-</pre>
+<p align="center">
+  Found a bug or have an idea? Fork a repo and <a href="https://git.gtahub.st/Voidopcode/Vilocity/pulls">open a pull request</a>, or <a href="https://git.gtahub.st/Voidopcode/Vilocity/issues">file an issue</a>.
+</p>
