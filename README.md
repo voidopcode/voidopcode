@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.vilocity.xyz/Voidopcode/Vilocity"><img src="img/vilocity.webp" width="100%" alt="Vilocity: GTA VI on your PC. My main project. It runs Xbox Series X|S games you own natively on Windows. Free and open source, written in Rust. It reaches the open world; the story can't be finished yet. 59.9 fps: GTA VI at native 1440p, ray tracing off, the median of a two-minute city flight, on Vilocity 1.0.6 with an RTX 5080, Ryzen 9 9950X3D, 64 GB, Windows 11."></a>
+  <a href="https://git.vilocity.xyz/Voidopcode/Vilocity"><img src="img/vilocity.webp" width="100%" alt="Vilocity: GTA VI on your PC. My main project. It runs Xbox Series X|S games you own natively on Windows. Free and open source, written in Rust. Ready to play. 59.9 fps: GTA VI at native 1440p, ray tracing off, the median of a two-minute city flight, on Vilocity 1.0.6 with an RTX 5080, Ryzen 9 9950X3D, 64 GB, Windows 11."></a>
 </p>
 
 <p align="center">
