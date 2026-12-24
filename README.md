@@ -3,12 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://git.vilocity.xyz/Voidopcode/Vilocity"><img src="img/vilocity.webp" width="100%" alt="Vilocity: GTA VI on your PC. My main project. It runs Xbox Series X|S games you own natively on Windows. Free and open source, written in Rust. Ready to play. 59.9 fps: GTA VI at native 1440p, ray tracing off, the median of a two-minute city flight, on Vilocity 1.0.6 with an RTX 5080, Ryzen 9 9950X3D, 64 GB, Windows 11."></a>
+  <a href="https://git.vilocity.xyz/Voidopcode/Vilocity"><img src="img/vilocity-ready.webp" width="100%" alt="Vilocity: GTA VI on your PC. My main project. It runs Xbox Series X|S games you own natively on Windows. Free and open source, written in Rust. Ready to play. 59.9 fps: GTA VI at native 1440p, ray tracing off, the median of a two-minute city flight, on Vilocity 1.0.6 with an RTX 5080, Ryzen 9 9950X3D, 64 GB, Windows 11."></a>
 </p>
 
 <p align="center">
   <a href="https://git.vilocity.xyz/Voidopcode/Vilocity/releases/latest"><img src="img/btn-release.webp" height="44" alt="Download Latest"></a>
   <a href="https://vilocity.xyz"><img src="img/btn-site.webp" height="44" alt="Website: vilocity.xyz"></a>
+  <a href="https://vilocity.xyz/status"><img src="img/btn-status.webp" height="44" alt="Live status of the websites, downloads and bots"></a>
   <a href="https://git.vilocity.xyz/Voidopcode/Vilocity"><img src="img/btn-code.webp" height="44" alt="Vilocity code"></a>
   <a href="https://discord.gg/mWzP7ejTek"><img src="img/btn-discord.webp" height="44" alt="Discord"></a>
   <a href="https://fluxer.gg/P7uJHT1U"><img src="img/btn-fluxer.webp" height="44" alt="Fluxer"></a>
