@@ -7,14 +7,14 @@
 </p>
 
 <p align="center">
-  <a href="https://git.vilocity.xyz/Voidopcode/Vilocity/releases/latest"><img src="img/btn-release.webp" height="44" alt="Download Latest"></a>
-  <a href="https://vilocity.xyz"><img src="img/btn-site.webp" height="44" alt="Website: vilocity.xyz"></a>
-  <a href="https://vilocity.xyz/status"><img src="img/btn-status.webp" height="44" alt="Live status of the websites, downloads and bots"></a>
-  <a href="https://git.vilocity.xyz/Voidopcode/Vilocity"><img src="img/btn-code.webp" height="44" alt="Vilocity code"></a>
-  <a href="https://discord.gg/mWzP7ejTek"><img src="img/btn-discord.webp" height="44" alt="Discord"></a>
-  <a href="https://fluxer.gg/P7uJHT1U"><img src="img/btn-fluxer.webp" height="44" alt="Fluxer"></a>
-  <a href="https://x.com/voidopcode0x"><img src="img/btn-x.webp" height="44" alt="X: @voidopcode0x"></a>
-  <a href="https://ko-fi.com/voidopcode"><img src="img/btn-tip.webp" height="44" alt="Leave a tip"></a>
+  <a href="https://git.vilocity.xyz/Voidopcode/Vilocity/releases/latest"><img src="img/btn-release-2.webp" height="44" alt="Download Latest"></a>
+  <a href="https://vilocity.xyz"><img src="img/btn-site-2.webp" height="44" alt="Website: vilocity.xyz"></a>
+  <a href="https://vilocity.xyz/status"><img src="img/btn-status-2.webp" height="44" alt="Live status of the websites, downloads and bots"></a>
+  <a href="https://git.vilocity.xyz/Voidopcode/Vilocity"><img src="img/btn-code-2.webp" height="44" alt="Vilocity code"></a>
+  <a href="https://discord.gg/mWzP7ejTek"><img src="img/btn-discord-2.webp" height="44" alt="Discord"></a>
+  <a href="https://fluxer.gg/P7uJHT1U"><img src="img/btn-fluxer-2.webp" height="44" alt="Fluxer"></a>
+  <a href="https://x.com/voidopcode0x"><img src="img/btn-x-2.webp" height="44" alt="X: @voidopcode0x"></a>
+  <a href="https://ko-fi.com/voidopcode"><img src="img/btn-tip-2.webp" height="44" alt="Leave a tip"></a>
 </p>
 
 <p align="center">
